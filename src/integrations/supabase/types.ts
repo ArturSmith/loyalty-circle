@@ -32,6 +32,7 @@ export type Database = {
           region: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address_line1?: string | null
           address_line2?: string | null
@@ -91,6 +92,7 @@ export type Database = {
           status: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           accepted_at?: string | null
           business_id: string
@@ -137,6 +139,7 @@ export type Database = {
           platform: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           created_at?: string
@@ -169,6 +172,7 @@ export type Database = {
           sender_id: string
           thread_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -203,6 +207,7 @@ export type Database = {
           member_a: string | null
           member_b: string | null
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           created_at?: string
@@ -265,6 +270,7 @@ export type Database = {
           website: string | null
           welcome_message: string | null
         }
+        ComputedFields: never
         Insert: {
           accepted_by_platform?: boolean
           address_line1?: string | null
@@ -341,10 +347,11 @@ export type Database = {
           customer_id: string | null
           event_type: string
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           step_number: number | null
           template_id: string | null
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           card_instance_id?: string | null
@@ -352,7 +359,7 @@ export type Database = {
           customer_id?: string | null
           event_type: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           step_number?: number | null
           template_id?: string | null
         }
@@ -363,7 +370,7 @@ export type Database = {
           customer_id?: string | null
           event_type?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           step_number?: number | null
           template_id?: string | null
         }
@@ -388,6 +395,7 @@ export type Database = {
           wallet_synced_at: string | null
           wallet_synced_stamps: number | null
         }
+        ComputedFields: never
         Insert: {
           anon_secret?: string | null
           claimed_at?: string | null
@@ -446,6 +454,7 @@ export type Database = {
           template_id: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           card_instance_id?: string | null
@@ -520,7 +529,7 @@ export type Database = {
           grid_cols: number | null
           id: string
           logo_url: string | null
-          rewards: Json
+          rewards: NonNullable<Json>
           shape: string
           stamp_icon: string
           stamp_shape: string
@@ -534,6 +543,7 @@ export type Database = {
           updated_at: string
           usage_instructions: string | null
         }
+        ComputedFields: never
         Insert: {
           accent_color?: string
           accepted_by_platform?: boolean
@@ -547,7 +557,7 @@ export type Database = {
           grid_cols?: number | null
           id?: string
           logo_url?: string | null
-          rewards?: Json
+          rewards?: NonNullable<Json>
           shape?: string
           stamp_icon?: string
           stamp_shape?: string
@@ -574,7 +584,7 @@ export type Database = {
           grid_cols?: number | null
           id?: string
           logo_url?: string | null
-          rewards?: Json
+          rewards?: NonNullable<Json>
           shape?: string
           stamp_icon?: string
           stamp_shape?: string
@@ -607,6 +617,7 @@ export type Database = {
           sender_id: string | null
           sender_role: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           conversation_id: string
@@ -643,6 +654,7 @@ export type Database = {
           id: string
           last_message_at: string
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           business_last_read_at?: string
@@ -678,6 +690,7 @@ export type Database = {
           expires_at: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_id: string
@@ -708,7 +721,7 @@ export type Database = {
           entity_id: string
           entity_type: string
           id: string
-          proposed_data: Json
+          proposed_data: NonNullable<Json>
           rejection_reason: string | null
           reviewed_at: string | null
           reviewed_by: string | null
@@ -717,6 +730,7 @@ export type Database = {
           submitted_by: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           change_kind: string
@@ -724,7 +738,7 @@ export type Database = {
           entity_id: string
           entity_type: string
           id?: string
-          proposed_data: Json
+          proposed_data: NonNullable<Json>
           rejection_reason?: string | null
           reviewed_at?: string | null
           reviewed_by?: string | null
@@ -740,7 +754,7 @@ export type Database = {
           entity_id?: string
           entity_type?: string
           id?: string
-          proposed_data?: Json
+          proposed_data?: NonNullable<Json>
           rejection_reason?: string | null
           reviewed_at?: string | null
           reviewed_by?: string | null
@@ -765,6 +779,7 @@ export type Database = {
           read_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           notification_id: string
           read_at?: string
@@ -795,10 +810,11 @@ export type Database = {
           dedupe_key: string | null
           event_type: string
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           recipient_id: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           action_url?: string | null
           audience: string
@@ -808,7 +824,7 @@ export type Database = {
           dedupe_key?: string | null
           event_type: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           recipient_id?: string | null
           title: string
         }
@@ -821,7 +837,7 @@ export type Database = {
           dedupe_key?: string | null
           event_type?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           recipient_id?: string | null
           title?: string
         }
@@ -847,6 +863,7 @@ export type Database = {
           trial_started_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -880,6 +897,7 @@ export type Database = {
           issued_by: string
           step_number: number
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           card_instance_id: string
@@ -930,6 +948,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at_period_end?: boolean | null
           created_at?: string | null
@@ -971,6 +990,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -999,6 +1019,7 @@ export type Database = {
           step_number: number
           template_id: string | null
         }
+        ComputedFields: never
         Insert: {
           business_id: string
           card_instance_id?: string | null
@@ -1059,6 +1080,7 @@ export type Database = {
           platform: string
           template_id: string | null
         }
+        ComputedFields: never
         Insert: {
           card_instance_id: string
           created_at?: string
@@ -1272,7 +1294,10 @@ export type Database = {
               business_id: string
             }[]
           }
-      get_my_customer_qr_token: { Args: never; Returns: string }
+      get_my_customer_qr_token: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       get_pending_moderation: {
         Args: { _entity_id: string; _entity_type: string }
         Returns: Json
@@ -1304,7 +1329,10 @@ export type Database = {
         Args: { _env?: string; _template_id: string }
         Returns: Json
       }
-      issue_my_rotating_customer_qr_token: { Args: never; Returns: string }
+      issue_my_rotating_customer_qr_token: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       mark_conversation_read: {
         Args: { _conversation_id: string; _scope: string }
         Returns: undefined
